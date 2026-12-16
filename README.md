@@ -4,7 +4,7 @@
 
 Welcome to my GitHub profile! 🚀
 
-I am a 2026 Computer Science graduate with a strong foundation in Java, Python, Data Structures, Algorithms, and Software Development. I am currently a CodeGnan student, continuously improving my programming and technical skills through practical learning and projects.
+I am a 2026 Computer Science graduate with a strong foundation in Java, Python, Data Structures, Algorithms, and Software Development. I am continuously improving my programming and technical skills through practical learning and projects.
 
 ## 👩‍💻 About Me
 
